@@ -29,12 +29,14 @@ export function AdminSidebar() {
 
   const handleLogout = async () => {
     try {
+      await fetch('/api/admin/auth/logout', { method: 'POST' });
       const supabase = createClient();
       await supabase.auth.signOut();
     } catch {
       // Fallback
     }
     router.push('/admin/login');
+    router.refresh();
   };
 
   return (

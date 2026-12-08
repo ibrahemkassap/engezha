@@ -230,7 +230,7 @@ export default async function ProjectDetailPage({
                 href={`/start-project?project=${project.id}`}
                 variant="accent"
                 showIcon={false}
-                className="w-full sm:w-auto flex items-center justify-center gap-2 px-5 py-3 rounded-xl sm:rounded-2xl text-white font-bold text-xs sm:text-sm shadow-md shadow-orange-900/20 active:scale-[0.98]"
+                className="w-full sm:w-auto flex items-center justify-center gap-2 px-5 py-3 rounded-xl sm:rounded-2xl text-white font-bold text-xs sm:text-sm shadow-md shadow-editorial active:scale-[0.98]"
               >
                 <MessagesSquare className="w-4 h-4" />
                 <span>ناقش السعر واطلب موقعك الآن</span>
@@ -280,7 +280,7 @@ export default async function ProjectDetailPage({
               <div className="bg-white dark:bg-brand-dark-surface rounded-2xl sm:rounded-3xl border border-brand-border dark:border-brand-dark-border p-4 sm:p-6 md:p-8 space-y-5 shadow-sm">
                 {project.problem_solved && (
                   <div className="space-y-2">
-                    <span className="text-[11px] font-bold uppercase tracking-wider text-purple-600 dark:text-purple-400">
+                    <span className="text-[11px] font-bold uppercase tracking-wider text-brand-indigo dark:text-brand-gold">
                       التحدي المحلول
                     </span>
                     <h2 className="text-base sm:text-lg font-extrabold text-brand-text dark:text-brand-dark-text">
@@ -303,7 +303,7 @@ export default async function ProjectDetailPage({
                           key={aIdx}
                           className="px-3 py-1.5 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-300 flex items-center gap-1.5"
                         >
-                          <Users2 className="w-3.5 h-3.5 text-brand-primary dark:text-purple-400" />
+                          <Users2 className="w-3.5 h-3.5 text-brand-primary dark:text-brand-gold" />
                           <span>{aud}</span>
                         </span>
                       ))}
@@ -389,7 +389,7 @@ export default async function ProjectDetailPage({
                   <ul className="space-y-2">
                     {project.customization_options.map((opt, oIdx) => (
                       <li key={oIdx} className="flex items-start gap-2.5 text-xs sm:text-sm text-brand-muted dark:text-brand-dark-muted">
-                        <span className="w-1.5 h-1.5 rounded-full bg-brand-primary dark:bg-purple-400 mt-2 flex-shrink-0" />
+                        <span className="w-1.5 h-1.5 rounded-full bg-brand-indigo dark:bg-brand-gold mt-2 flex-shrink-0" />
                         <span>{opt}</span>
                       </li>
                     ))}
@@ -438,7 +438,7 @@ export default async function ProjectDetailPage({
               {project.faq_items && project.faq_items.length > 0 && (
                 <div className="bg-white dark:bg-brand-dark-surface rounded-2xl sm:rounded-3xl border border-brand-border dark:border-brand-dark-border p-4 sm:p-6 md:p-8 space-y-4 shadow-sm">
                   <div className="flex items-center gap-2">
-                    <HelpCircle className="w-5 h-5 text-brand-primary dark:text-purple-400" />
+                    <HelpCircle className="w-5 h-5 text-brand-primary dark:text-brand-gold" />
                     <h2 className="text-base sm:text-lg font-bold text-brand-text dark:text-brand-dark-text">
                       أسئلة شائعة حول هذا المشروع
                     </h2>
@@ -490,7 +490,7 @@ export default async function ProjectDetailPage({
                 </div>
 
                 {project.estimated_timeline && (
-                  <div className="p-3.5 rounded-xl bg-purple-50 dark:bg-purple-950/40 border border-purple-200 dark:border-purple-800/60 flex items-center gap-2.5 text-xs text-purple-900 dark:text-purple-300 font-bold">
+                  <div className="p-3.5 rounded-xl bg-brand-mist/70 dark:bg-brand-dark-elevated border border-brand-border dark:border-brand-indigo/60 flex items-center gap-2.5 text-xs text-brand-navy dark:text-brand-gold font-bold">
                     <Clock className="w-4 h-4 text-brand-accent flex-shrink-0" />
                     <span>المدة المتوقعة: {project.estimated_timeline}</span>
                   </div>
@@ -503,7 +503,7 @@ export default async function ProjectDetailPage({
                     href={`/start-project?project=${project.id}`}
                     variant="accent"
                     showIcon={false}
-                    className="w-full py-4 px-5 rounded-2xl text-sm font-extrabold shadow-lg shadow-orange-900/25 flex items-center justify-center gap-2"
+                    className="w-full py-4 px-5 rounded-2xl text-sm font-bold shadow-editorial flex items-center justify-center gap-2"
                   >
                     <MessagesSquare className="w-4 h-4" />
                     <span>ناقش السعر وخطة التنفيذ</span>
@@ -582,7 +582,7 @@ export default async function ProjectDetailPage({
                 </div>
                 <Link
                   href="/projects"
-                  className="text-xs font-bold text-brand-primary dark:text-purple-300 hover:text-brand-accent transition-colors flex items-center gap-1"
+                  className="text-xs font-bold text-brand-primary dark:text-brand-gold hover:text-brand-accent transition-colors flex items-center gap-1"
                 >
                   <span>كافة النماذج ({allProjects.length})</span>
                   <ArrowLeft className="w-3.5 h-3.5" />

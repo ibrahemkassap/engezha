@@ -1,9 +1,11 @@
 import { getCategories } from '@/lib/data';
+import { requireAdminPage } from '@/lib/admin-auth';
 import { Tags } from 'lucide-react';
 
 export const dynamic = 'force-dynamic';
 
 export default async function AdminCategoriesPage() {
+  await requireAdminPage();
   const categories = await getCategories();
 
   return (

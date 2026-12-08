@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { getInquiryById } from '@/lib/admin-data';
+import { requireAdminPage } from '@/lib/admin-auth';
 import { InquiryDetailClient } from '@/components/admin/InquiryDetailClient';
 import { ArrowRight } from 'lucide-react';
 
@@ -13,6 +14,7 @@ interface InquiryDetailPageProps {
 export default async function AdminInquiryDetailPage({
   params,
 }: InquiryDetailPageProps) {
+  await requireAdminPage();
   const inquiry = await getInquiryById(params.id);
 
   if (!inquiry) {

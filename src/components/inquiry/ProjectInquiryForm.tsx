@@ -362,7 +362,7 @@ export function ProjectInquiryForm({
       <div className="space-y-4">
         <div className="flex items-center justify-between text-xs font-extrabold text-brand-muted dark:text-brand-dark-muted">
           <span>الخطوة {currentStep} من 7</span>
-          <span className="text-brand-primary dark:text-purple-300 font-bold">
+          <span className="text-brand-primary dark:text-brand-gold font-bold">
             {stepsMeta[currentStep - 1]?.title}
           </span>
         </div>
@@ -370,7 +370,7 @@ export function ProjectInquiryForm({
         {/* Progress Bar */}
         <div className="w-full h-2 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
           <div
-            className="h-full bg-gradient-to-l from-purple-600 to-brand-accent transition-all duration-300 rounded-full"
+            className="h-full bg-brand-indigo dark:bg-brand-gold transition-all duration-300 rounded-full"
             style={{ width: `${(currentStep / 7) * 100}%` }}
           />
         </div>
@@ -386,7 +386,7 @@ export function ProjectInquiryForm({
                 key={s.num}
                 className={`flex flex-col items-center gap-1.5 text-center ${
                   isCurrent
-                    ? 'text-brand-primary dark:text-purple-300 font-extrabold'
+                    ? 'text-brand-primary dark:text-brand-gold font-extrabold'
                     : isCompleted
                     ? 'text-emerald-600 dark:text-emerald-400 font-semibold'
                     : 'text-slate-400 font-medium'
@@ -446,7 +446,7 @@ export function ProjectInquiryForm({
                 onClick={() => setExecutionMode('existing_project')}
                 className={`p-5 rounded-2xl border cursor-pointer transition-all flex items-start gap-3 ${
                   executionMode === 'existing_project'
-                    ? 'border-brand-primary dark:border-purple-500 bg-purple-50/50 dark:bg-purple-950/20 shadow-xs'
+                    ? 'border-brand-primary dark:border-brand-indigo bg-brand-mist/70/50 dark:bg-brand-navy/20 shadow-xs'
                     : 'border-brand-border dark:border-brand-dark-border hover:bg-slate-50 dark:hover:bg-slate-800/40'
                 }`}
               >
@@ -460,7 +460,7 @@ export function ProjectInquiryForm({
                 />
                 <div>
                   <div className="font-extrabold text-sm text-brand-text dark:text-white flex items-center gap-1.5">
-                    <Layers className="w-4 h-4 text-brand-primary dark:text-purple-400" />
+                    <Layers className="w-4 h-4 text-brand-primary dark:text-brand-gold" />
                     <span>تخصيص نموذج من المعرض</span>
                   </div>
                   <p className="text-xs text-brand-muted dark:text-brand-dark-muted mt-1 leading-relaxed">
@@ -473,7 +473,7 @@ export function ProjectInquiryForm({
                 onClick={() => setExecutionMode('custom_project')}
                 className={`p-5 rounded-2xl border cursor-pointer transition-all flex items-start gap-3 ${
                   executionMode === 'custom_project'
-                    ? 'border-brand-accent dark:border-brand-dark-action bg-orange-50/50 dark:bg-orange-950/20 shadow-xs'
+                    ? 'border-brand-accent dark:border-brand-dark-action bg-brand-gold/10/50 dark:bg-brand-gold/10 shadow-xs'
                     : 'border-brand-border dark:border-brand-dark-border hover:bg-slate-50 dark:hover:bg-slate-800/40'
                 }`}
               >
@@ -775,7 +775,7 @@ export function ProjectInquiryForm({
                     onClick={() => setBudgetRange(b.val)}
                     className={`p-3.5 rounded-2xl border text-right transition-all ${
                       budgetRange === b.val
-                        ? 'border-brand-primary bg-purple-50/50 dark:bg-purple-950/30 font-extrabold text-brand-primary dark:text-purple-300'
+                        ? 'border-brand-primary bg-brand-mist/70/50 dark:bg-brand-navy/30 font-extrabold text-brand-primary dark:text-brand-gold'
                         : 'border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 text-slate-700 dark:text-slate-300'
                     }`}
                   >
@@ -835,7 +835,7 @@ export function ProjectInquiryForm({
             </div>
 
             <div className="border-2 border-dashed border-slate-300 dark:border-slate-700 rounded-3xl p-8 text-center space-y-3 bg-slate-50/50 dark:bg-slate-900/40">
-              <UploadCloud className="w-10 h-10 text-brand-primary dark:text-purple-400 mx-auto" />
+              <UploadCloud className="w-10 h-10 text-brand-primary dark:text-brand-gold mx-auto" />
               <div>
                 <p className="text-xs font-bold text-brand-text dark:text-white">
                   اسحب الملفات هنا أو اضغط لاختيارها من جهازك
@@ -869,7 +869,7 @@ export function ProjectInquiryForm({
                       className="p-3 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 flex items-center justify-between text-xs"
                     >
                       <div className="flex items-center gap-2 truncate">
-                        <Paperclip className="w-4 h-4 text-brand-primary dark:text-purple-400 flex-shrink-0" />
+                        <Paperclip className="w-4 h-4 text-brand-primary dark:text-brand-gold flex-shrink-0" />
                         <span className="font-bold truncate text-brand-text dark:text-white">
                           {att.name}
                         </span>
@@ -968,7 +968,7 @@ export function ProjectInquiryForm({
                       onClick={() => setPreferredContactMethod(ch.id as 'whatsapp' | 'phone' | 'email')}
                       className={`px-3.5 py-2 rounded-xl text-xs font-bold border transition-all flex items-center gap-1.5 ${
                         preferredContactMethod === ch.id
-                          ? 'border-brand-primary bg-purple-50 dark:bg-purple-950/40 text-brand-primary dark:text-purple-300 font-extrabold'
+                          ? 'border-brand-primary bg-brand-mist/70 dark:bg-brand-dark-elevated text-brand-primary dark:text-brand-gold font-extrabold'
                           : 'border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-400'
                       }`}
                     >
@@ -1030,15 +1030,15 @@ export function ProjectInquiryForm({
 
               <div className="pt-3 border-t border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2">
                 <span className="text-slate-500">بيانات مقدم الطلب:</span>
-                <span className="font-extrabold text-brand-primary dark:text-purple-300">
+                <span className="font-extrabold text-brand-primary dark:text-brand-gold">
                   {fullName} | {phone} | {email}
                 </span>
               </div>
             </div>
 
             {/* Consent & NDA Banner */}
-            <div className="p-4 rounded-2xl bg-purple-50/70 dark:bg-purple-950/30 border border-purple-200 dark:border-purple-800 space-y-3">
-              <div className="flex items-center gap-2 text-xs font-bold text-brand-primary dark:text-purple-300">
+            <div className="p-4 rounded-2xl bg-brand-mist/70/70 dark:bg-brand-navy/30 border border-brand-border dark:border-brand-indigo space-y-3">
+              <div className="flex items-center gap-2 text-xs font-bold text-brand-primary dark:text-brand-gold">
                 <ShieldCheck className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
                 <span>حماية كاملة لأفكارك واتفاقية عدم إفصاح (NDA)</span>
               </div>
@@ -1085,7 +1085,7 @@ export function ProjectInquiryForm({
             <button
               type="submit"
               disabled={isSubmitting}
-              className="inline-flex items-center gap-2 px-8 py-3.5 rounded-xl bg-brand-accent hover:bg-brand-accentHover text-white text-sm font-extrabold transition-all shadow-lg shadow-orange-900/20 active:scale-95 disabled:opacity-50"
+              className="inline-flex items-center gap-2 px-8 py-3.5 rounded-xl bg-brand-accent hover:bg-brand-accentHover text-white text-sm font-extrabold transition-all shadow-lg shadow-editorial active:scale-95 disabled:opacity-50"
             >
               {isSubmitting ? (
                 <>

@@ -249,7 +249,7 @@ export function DeveloperProjectSubmissionForm() {
         </div>
 
         {/* Next Steps Note */}
-        <div className="p-4 rounded-2xl bg-purple-50/70 dark:bg-purple-950/20 border border-purple-200/60 dark:border-purple-900/40 max-w-lg mx-auto text-right text-xs text-brand-muted dark:text-brand-dark-muted space-y-1.5">
+        <div className="p-4 rounded-2xl bg-brand-mist/70/70 dark:bg-brand-navy/20 border border-brand-border/60 dark:border-brand-indigo/40 max-w-lg mx-auto text-right text-xs text-brand-muted dark:text-brand-dark-muted space-y-1.5">
           <div className="flex items-center gap-1.5 font-bold text-brand-primary dark:text-brand-dark-primary">
             <ShieldCheck className="w-4 h-4 text-brand-primary dark:text-brand-dark-primary" />
             <span>ماذا يحدث بعد الإرسال؟</span>
@@ -518,7 +518,7 @@ export function DeveloperProjectSubmissionForm() {
                         onClick={() => setReadinessStatus(level.title)}
                         className={`p-3.5 rounded-2xl border cursor-pointer transition-all space-y-1 ${
                           isSelected
-                            ? 'bg-purple-50 dark:bg-purple-950/40 border-brand-primary shadow-xs'
+                            ? 'bg-brand-mist/70 dark:bg-brand-dark-elevated border-brand-primary shadow-xs'
                             : 'bg-slate-50 dark:bg-brand-dark-bg border-slate-200 dark:border-brand-dark-border hover:border-brand-primary/60'
                         }`}
                       >
@@ -684,7 +684,7 @@ export function DeveloperProjectSubmissionForm() {
                     onClick={() => setSellingModel(model.id)}
                     className={`p-4 rounded-2xl border cursor-pointer transition-all space-y-2 ${
                       isSelected
-                        ? 'bg-purple-50 dark:bg-purple-950/40 border-brand-primary ring-2 ring-brand-primary/20 shadow-sm'
+                        ? 'bg-brand-mist/70 dark:bg-brand-dark-elevated border-brand-primary ring-2 ring-brand-primary/20 shadow-sm'
                         : 'bg-slate-50 dark:bg-brand-dark-bg border-slate-200 dark:border-brand-dark-border hover:border-brand-primary/60'
                     }`}
                   >
@@ -771,7 +771,7 @@ export function DeveloperProjectSubmissionForm() {
 
               <button
                 type="submit"
-                className="flex items-center gap-2.5 px-8 py-4 rounded-2xl bg-brand-action hover:bg-brand-actionHover text-white font-extrabold text-sm sm:text-base shadow-lg shadow-orange-900/30 active:scale-95 transition-all"
+                className="flex items-center gap-2.5 px-8 py-4 rounded-2xl bg-brand-navy dark:bg-brand-gold hover:bg-brand-indigo dark:hover:bg-brand-accentHover text-brand-ivory dark:text-brand-navy font-bold text-sm sm:text-base shadow-editorial active:scale-95 transition-all"
               >
                 <Send className="w-4 h-4" />
                 <span>إرسال المشروع وبدء المراجعة والبيع</span>

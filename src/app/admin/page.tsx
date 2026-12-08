@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { getAdminOverviewMetrics } from '@/lib/admin-data';
+import { requireAdminPage } from '@/lib/admin-auth';
 import { InquiryStatusBadge } from '@/components/admin/InquiryStatusBadge';
 import { formatArabicDate } from '@/lib/utils';
 import {
@@ -14,6 +15,7 @@ import {
 export const dynamic = 'force-dynamic';
 
 export default async function AdminDashboardPage() {
+  await requireAdminPage();
   const metrics = await getAdminOverviewMetrics();
 
   const cards = [

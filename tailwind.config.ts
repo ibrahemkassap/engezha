@@ -11,35 +11,74 @@ const config: Config = {
     extend: {
       colors: {
         brand: {
-          bg: "#F9F8FC",          // Light background: درجة أوف-وايت مائلة للبنفسجي الناعم
-          card: "#FFFFFF",        // Clean card surface
-          text: "#1E1B2E",        // الرمادي الداكن للنصوص
-          muted: "#6E6B7B",       // الرمادي المتوسط للنصوص الفرعية
-          primary: "#5B2C6F",     // البنفسجي الملكي (Primary Brand / Accent)
-          primaryHover: "#4A154B",
-          accent: "#FF6B00",      // البرتقالي المنطلق (Action Accent CTA)
-          accentHover: "#E05E00",
-          action: "#FF6B00",      // Alias for action CTA
-          actionHover: "#E05E00",
-          deep: "#1E1B2E",        // Deep brand dark
-          subtle: "#F3EEFA",      // Subtle purple surface tint
-          border: "#E5E0EE",      // Soft purple-tinted divider/border
+          // Core International Technology Palette
+          navy: "#101B35",        // Deep Navy — Authority, Engineering Precision
+          indigo: "#343B75",      // Indigo — Primary Technology Accent
+          ivory: "#F5F3EE",       // Ivory — Editorial Light Canvas
+          gold: "#C5A66B",        // Champagne Gold — Sparingly Used Distinction
+          mist: "#E5EBF5",        // Mist — Soft Surface & Subtle Tint
+
+          // Semantic Light Mode Tokens
+          bg: "#F5F3EE",
+          card: "#FFFFFF",
+          text: "#101B35",
+          muted: "#4A5670",
+          primary: "#343B75",
+          primaryHover: "#101B35",
+          accent: "#C5A66B",
+          accentHover: "#B09055",
+          action: "#101B35",
+          actionHover: "#343B75",
+          deep: "#101B35",
+          subtle: "#E5EBF5",
+          border: "#D8E0EE",
           positive: "#15803D",
-          attention: "#FF6B00",
+          attention: "#C5A66B",
           error: "#DC2626",
+
+          // Semantic Dark Mode Tokens
           dark: {
-            bg: "#0F0C1B",        // Deep Navy Background
-            surface: "#1A162B",   // Surface / Cards
-            border: "#2D2744",    // Borders & Dividers
-            primary: "#8A4FFF",   // Royal Purple Neon
-            action: "#FF7A1A",    // Action Accent CTA
-            text: "#F3F0F9",      // Text Main
-            muted: "#A098B5",     // Text Muted
+            bg: "#0A1124",
+            surface: "#101B35",
+            elevated: "#172546",
+            border: "#223259",
+            primary: "#7E88D9",
+            action: "#C5A66B",
+            text: "#F5F3EE",
+            muted: "#A6B2CC",
           },
         },
       },
       fontFamily: {
-        arabic: ["var(--font-arabic)", "Cairo", "IBM Plex Sans Arabic", "sans-serif"],
+        arabic: [
+          "var(--font-arabic)",
+          "IBM Plex Sans Arabic",
+          "var(--font-latin)",
+          "Manrope",
+          "sans-serif",
+        ],
+        latin: [
+          "var(--font-latin)",
+          "Manrope",
+          "var(--font-arabic)",
+          "IBM Plex Sans Arabic",
+          "sans-serif",
+        ],
+        sans: [
+          "var(--font-arabic)",
+          "IBM Plex Sans Arabic",
+          "var(--font-latin)",
+          "Manrope",
+          "sans-serif",
+        ],
+      },
+      borderRadius: {
+        "2xl": "1rem",
+        "3xl": "1.5rem",
+      },
+      boxShadow: {
+        editorial: "0 12px 32px -12px rgba(16, 27, 53, 0.10)",
+        "editorial-lg": "0 24px 48px -16px rgba(16, 27, 53, 0.16)",
       },
     },
   },

@@ -15,7 +15,7 @@ export function ThemeToggle() {
   if (!mounted) {
     return (
       <div
-        className="w-9 h-9 rounded-xl border border-brand-border/60 bg-white/60 dark:bg-brand-dark-surface dark:border-brand-dark-border"
+        className="w-9 h-9 rounded-xl border border-brand-border bg-white/80 dark:bg-brand-dark-surface dark:border-brand-dark-border"
         aria-hidden="true"
       />
     );
@@ -27,14 +27,14 @@ export function ThemeToggle() {
     <button
       type="button"
       onClick={() => setTheme(isDark ? 'light' : 'dark')}
-      className="p-2 rounded-xl text-brand-muted hover:text-brand-text dark:text-brand-dark-muted dark:hover:text-brand-dark-text bg-brand-subtle/50 hover:bg-brand-subtle dark:bg-brand-dark-surface dark:hover:bg-brand-dark-border border border-brand-border/50 dark:border-brand-dark-border transition-all duration-200"
+      className="p-2 rounded-xl text-brand-navy hover:text-brand-indigo dark:text-brand-ivory dark:hover:text-brand-gold bg-brand-mist/60 hover:bg-brand-mist dark:bg-brand-dark-surface dark:hover:bg-brand-dark-elevated border border-brand-border dark:border-brand-dark-border transition-colors duration-200"
       aria-label={isDark ? 'التبديل إلى الوضع النهاري' : 'التبديل إلى الوضع الليلي'}
       title={isDark ? 'التبديل إلى الوضع النهاري' : 'التبديل إلى الوضع الليلي'}
     >
       {isDark ? (
-        <Sun className="w-5 h-5 text-[#FF7A1A]" />
+        <Sun className="w-4 h-4 text-brand-gold" />
       ) : (
-        <Moon className="w-5 h-5 text-brand-primary" />
+        <Moon className="w-4 h-4 text-brand-indigo" />
       )}
     </button>
   );

@@ -300,7 +300,7 @@ export function ProjectCatalogClient({
                   onClick={() => handleTechChange(tech)}
                   className={`px-2.5 py-1 rounded-lg text-[11px] font-bold transition-all ${
                     isSelected
-                      ? 'bg-purple-600 text-white shadow-xs'
+                      ? 'bg-brand-indigo text-white shadow-xs'
                       : 'bg-slate-100 dark:bg-slate-800/80 text-slate-600 dark:text-slate-300 hover:bg-slate-200'
                   }`}
                 >
@@ -314,7 +314,7 @@ export function ProjectCatalogClient({
         {/* Active Filters Summary & Reset */}
         <div className="pt-3 border-t border-brand-border/60 dark:border-brand-dark-border flex flex-wrap items-center justify-between gap-3 text-xs">
           <div className="flex items-center gap-2">
-            <span className="font-extrabold text-brand-primary dark:text-purple-300">
+            <span className="font-extrabold text-brand-primary dark:text-brand-gold">
               النتائج المطابقة:
             </span>
             <span className="px-2.5 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 font-bold text-slate-700 dark:text-slate-200">

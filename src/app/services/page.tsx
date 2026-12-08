@@ -50,7 +50,7 @@ export default async function ServicesPage() {
       <main className="flex-1 w-full max-w-full overflow-x-hidden bg-brand-bg dark:bg-brand-dark-bg transition-colors duration-200">
         {/* Hero Section */}
         <section className="relative py-16 sm:py-24 overflow-hidden border-b border-brand-border/60 dark:border-brand-dark-border/60">
-          <div className="absolute top-0 right-1/2 translate-x-1/2 w-[800px] h-[350px] bg-gradient-to-b from-purple-200/50 dark:from-brand-dark-primary/10 to-transparent blur-3xl -z-10 pointer-events-none" />
+          <div className="absolute top-0 right-1/2 translate-x-1/2 w-[800px] h-[350px] bg-gradient-to-b from-brand-mist/70 dark:from-brand-indigo/15 to-transparent blur-3xl -z-10 pointer-events-none" />
 
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-subtle dark:bg-brand-dark-surface border border-brand-border dark:border-brand-dark-border text-xs font-bold text-brand-primary dark:text-brand-dark-primary">
@@ -58,9 +58,9 @@ export default async function ServicesPage() {
               <span>قدرات هندسية متكاملة لرواد الأعمال والشركات</span>
             </div>
 
-            <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-brand-text dark:text-brand-dark-text tracking-tight">
+            <h1 className="text-3xl sm:text-5xl lg:text-6xl font-bold text-brand-navy dark:text-brand-ivory tracking-tight">
               خدمات الإنتاج الرقمي <br />
-              <span className="text-transparent bg-clip-text bg-gradient-to-l from-purple-800 to-purple-950 dark:from-purple-300 dark:to-purple-500">
+              <span className="text-brand-indigo dark:text-brand-gold">
                 من الفكرة إلى الإطلاق الكامل
               </span>
             </h1>
@@ -97,11 +97,11 @@ export default async function ServicesPage() {
                 return (
                   <div
                     key={service.id}
-                    className="group relative bg-white dark:bg-brand-dark-surface rounded-3xl border border-brand-border dark:border-brand-dark-border p-7 shadow-xs hover:shadow-xl hover:border-brand-primary/40 dark:hover:border-purple-500/40 transition-all duration-300 flex flex-col justify-between"
+                    className="group relative bg-white dark:bg-brand-dark-surface rounded-3xl border border-brand-border dark:border-brand-dark-border p-7 shadow-xs hover:shadow-xl hover:border-brand-primary/40 dark:hover:border-brand-indigo/40 transition-all duration-300 flex flex-col justify-between"
                   >
                     <div className="space-y-4">
                       <div className="flex items-center justify-between">
-                        <div className="w-14 h-14 rounded-2xl bg-brand-subtle dark:bg-brand-dark-border/60 text-brand-primary dark:text-purple-300 flex items-center justify-center group-hover:scale-105 transition-transform">
+                        <div className="w-14 h-14 rounded-2xl bg-brand-subtle dark:bg-brand-dark-border/60 text-brand-primary dark:text-brand-gold flex items-center justify-center group-hover:scale-105 transition-transform">
                           <IconComponent className="w-7 h-7" />
                         </div>
                         <span className="text-[11px] font-extrabold px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
@@ -109,7 +109,7 @@ export default async function ServicesPage() {
                         </span>
                       </div>
 
-                      <h2 className="text-xl font-extrabold text-brand-text dark:text-brand-dark-text group-hover:text-brand-primary dark:group-hover:text-purple-300 transition-colors">
+                      <h2 className="text-xl font-extrabold text-brand-text dark:text-brand-dark-text group-hover:text-brand-primary dark:group-hover:text-brand-gold transition-colors">
                         {service.title}
                       </h2>
 
@@ -133,7 +133,7 @@ export default async function ServicesPage() {
                       </span>
                       <Link
                         href={`/services/${service.slug}`}
-                        className="inline-flex items-center gap-1.5 text-xs font-extrabold text-brand-primary dark:text-purple-300 hover:text-brand-accent transition-colors"
+                        className="inline-flex items-center gap-1.5 text-xs font-extrabold text-brand-primary dark:text-brand-gold hover:text-brand-accent transition-colors"
                       >
                         <span>تفاصيل الخدمة ومواصفاتها</span>
                         <ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-1" />
@@ -147,12 +147,12 @@ export default async function ServicesPage() {
         </section>
 
         {/* Workflow Banner */}
-        <section className="py-16 bg-purple-950 text-white relative overflow-hidden">
+        <section className="py-16 bg-brand-navy text-white relative overflow-hidden">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
             <h2 className="text-2xl sm:text-4xl font-extrabold">
               منهجية إنتاج واضحة وشفافة 100%
             </h2>
-            <p className="text-sm sm:text-base text-purple-200 max-w-2xl mx-auto leading-relaxed">
+            <p className="text-sm sm:text-base text-brand-mist max-w-2xl mx-auto leading-relaxed">
               لا توجد تكاليف خفية أو مواعيد تسليم وهمية. نحدد معك نطاق العمل بدقة، نوقع اتفاقية عدم إفصاح، ونسلمك تقارير أسبوعية حية حتى استلام مشروعك بنجاح.
             </p>
             <div className="pt-4 flex justify-center">

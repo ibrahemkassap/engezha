@@ -123,7 +123,7 @@ export function InquiriesTableClient({
                           مشروع مشابه
                         </span>
                       ) : (
-                        <span className="inline-block px-2 py-0.5 rounded bg-purple-950 text-purple-300 border border-purple-800 text-[11px]">
+                        <span className="inline-block px-2 py-0.5 rounded bg-brand-navy text-brand-gold border border-brand-indigo text-[11px]">
                           تصميم مخصص
                         </span>
                       )}

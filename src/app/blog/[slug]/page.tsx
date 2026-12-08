@@ -153,7 +153,7 @@ export default async function BlogDetailPage({ params }: ArticlePageProps) {
 
           {/* Header */}
           <div className="space-y-4">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-100 dark:bg-purple-950/60 text-brand-primary dark:text-purple-300 text-xs font-bold">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-mist dark:bg-brand-dark-elevated text-brand-primary dark:text-brand-gold text-xs font-bold">
               <BookOpen className="w-3.5 h-3.5" />
               <span>{article.category}</span>
             </div>
@@ -182,7 +182,7 @@ export default async function BlogDetailPage({ params }: ArticlePageProps) {
 
               <div className="flex items-center gap-4">
                 <span className="flex items-center gap-1.5">
-                  <Calendar className="w-4 h-4 text-brand-primary dark:text-purple-400" />
+                  <Calendar className="w-4 h-4 text-brand-primary dark:text-brand-gold" />
                   <span>{new Date(article.published_at).toLocaleDateString('ar-EG')}</span>
                 </span>
                 <span className="flex items-center gap-1.5">
@@ -205,7 +205,7 @@ export default async function BlogDetailPage({ params }: ArticlePageProps) {
           </div>
 
           {/* Article Excerpt Callout */}
-          <div className="p-6 rounded-2xl bg-purple-50 dark:bg-purple-950/40 border-r-4 border-brand-primary dark:border-purple-400 text-sm sm:text-base font-semibold text-purple-950 dark:text-purple-200 leading-relaxed">
+          <div className="p-6 rounded-2xl bg-brand-mist/70 dark:bg-brand-dark-elevated border-r-4 border-brand-primary dark:border-brand-gold text-sm sm:text-base font-semibold text-brand-navy dark:text-brand-mist leading-relaxed">
             {article.excerpt}
           </div>
 
@@ -271,11 +271,11 @@ export default async function BlogDetailPage({ params }: ArticlePageProps) {
           </div>
 
           {/* Conversion Box */}
-          <div className="p-8 sm:p-10 rounded-3xl bg-gradient-to-r from-purple-950 to-indigo-950 text-white text-center space-y-5 shadow-xl mt-12">
+          <div className="p-8 sm:p-10 rounded-3xl bg-brand-navy text-brand-ivory text-center space-y-5 shadow-editorial-lg mt-12 border border-brand-indigo">
             <h3 className="text-xl sm:text-3xl font-extrabold">
               هل لديك فكرة مشروع رقمي تريد مناقشتها؟
             </h3>
-            <p className="text-xs sm:text-sm text-purple-200 max-w-xl mx-auto leading-relaxed">
+            <p className="text-xs sm:text-sm text-brand-mist max-w-xl mx-auto leading-relaxed">
               فريقنا الهندسي جاهز لتحليل متطلباتك وتقديم مقترح هندسي متكامل ومحدد التكاليف والجدول الزمني.
             </p>
             <div className="pt-2 flex justify-center">

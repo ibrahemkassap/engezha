@@ -190,11 +190,11 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
 
           {/* Service Hero Header */}
           <div className="relative bg-white dark:bg-brand-dark-surface rounded-3xl border border-brand-border dark:border-brand-dark-border p-6 sm:p-12 shadow-sm overflow-hidden">
-            <div className="absolute top-0 right-0 w-96 h-96 bg-purple-100/50 dark:bg-purple-950/20 rounded-full blur-3xl -z-10 pointer-events-none" />
+            <div className="absolute top-0 right-0 w-96 h-96 bg-brand-mist/50 dark:bg-brand-navy/20 rounded-full blur-3xl -z-10 pointer-events-none" />
 
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-8 space-y-5">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-subtle dark:bg-brand-dark-border/60 text-brand-primary dark:text-purple-300 text-xs font-bold">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-subtle dark:bg-brand-dark-border/60 text-brand-primary dark:text-brand-gold text-xs font-bold">
                   <IconComponent className="w-4 h-4" />
                   <span>{service.hero_badge}</span>
                 </div>
@@ -203,7 +203,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                   {service.title}
                 </h1>
 
-                <p className="text-base sm:text-lg text-purple-900 dark:text-purple-300 font-semibold leading-relaxed">
+                <p className="text-base sm:text-lg text-brand-navy dark:text-brand-gold font-semibold leading-relaxed">
                   {service.headline}
                 </p>
 
@@ -239,7 +239,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                   <Clock className="w-4 h-4 text-brand-accent dark:text-brand-dark-action" />
                   <span>المدة التقديرية للتنفيذ</span>
                 </div>
-                <div className="text-base font-bold text-brand-primary dark:text-purple-300">
+                <div className="text-base font-bold text-brand-primary dark:text-brand-gold">
                   {service.timeline_estimate}
                 </div>
 
@@ -267,7 +267,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
             {/* Benefits */}
             <div className="bg-white dark:bg-brand-dark-surface rounded-3xl border border-brand-border dark:border-brand-dark-border p-6 sm:p-8 space-y-5">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-purple-100 dark:bg-purple-950/60 text-brand-primary dark:text-purple-300 flex items-center justify-center">
+                <div className="w-10 h-10 rounded-xl bg-brand-mist dark:bg-brand-dark-elevated text-brand-primary dark:text-brand-gold flex items-center justify-center">
                   <Sparkles className="w-5 h-5" />
                 </div>
                 <h2 className="text-lg sm:text-xl font-extrabold text-brand-text dark:text-brand-dark-text">
@@ -297,7 +297,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
               <ul className="space-y-3 pt-2">
                 {service.deliverables.map((item, idx) => (
                   <li key={idx} className="flex items-start gap-3 text-sm text-brand-muted dark:text-brand-dark-muted leading-relaxed">
-                    <CheckCircle2 className="w-5 h-5 text-brand-primary dark:text-purple-400 flex-shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-5 h-5 text-brand-primary dark:text-brand-gold flex-shrink-0 mt-0.5" />
                     <span>{item}</span>
                   </li>
                 ))}
@@ -308,7 +308,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
           {/* Suitable For Persona */}
           <div className="bg-white dark:bg-brand-dark-surface rounded-3xl border border-brand-border dark:border-brand-dark-border p-6 sm:p-8 space-y-4">
             <div className="flex items-center gap-3">
-              <Users2 className="w-5 h-5 text-brand-primary dark:text-purple-300" />
+              <Users2 className="w-5 h-5 text-brand-primary dark:text-brand-gold" />
               <h2 className="text-lg font-extrabold text-brand-text dark:text-brand-dark-text">
                 من هم المستفيدون الأنسب لهذه الخدمة؟
               </h2>
@@ -319,7 +319,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                   key={idx}
                   className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs font-semibold text-brand-text dark:text-slate-300 flex items-center gap-2.5"
                 >
-                  <span className="w-2 h-2 rounded-full bg-brand-primary dark:bg-purple-400 flex-shrink-0" />
+                  <span className="w-2 h-2 rounded-full bg-brand-indigo dark:bg-brand-gold flex-shrink-0" />
                   <span>{persona}</span>
                 </div>
               ))}
@@ -340,7 +340,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                 </div>
                 <Link
                   href="/projects"
-                  className="hidden sm:inline-flex items-center gap-1.5 text-xs font-bold text-brand-primary dark:text-purple-300 hover:text-brand-accent transition-colors"
+                  className="hidden sm:inline-flex items-center gap-1.5 text-xs font-bold text-brand-primary dark:text-brand-gold hover:text-brand-accent transition-colors"
                 >
                   <span>كافة النماذج المتاحة ({allProjects.length})</span>
                   <ArrowLeft className="w-3.5 h-3.5" />
@@ -358,7 +358,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
           {/* Service FAQ */}
           <div className="bg-white dark:bg-brand-dark-surface rounded-3xl border border-brand-border dark:border-brand-dark-border p-6 sm:p-10 space-y-6">
             <div className="flex items-center gap-3">
-              <HelpCircle className="w-6 h-6 text-brand-primary dark:text-purple-300" />
+              <HelpCircle className="w-6 h-6 text-brand-primary dark:text-brand-gold" />
               <h2 className="text-xl font-extrabold text-brand-text dark:text-brand-dark-text">
                 الأسئلة الشائعة حول {service.title}
               </h2>
@@ -378,11 +378,11 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
           </div>
 
           {/* Bottom Conversion CTA */}
-          <div className="rounded-3xl bg-gradient-to-r from-purple-950 via-purple-900 to-indigo-950 p-8 sm:p-12 text-center text-white space-y-6 shadow-xl">
+          <div className="rounded-3xl bg-brand-navy p-8 sm:p-12 text-center text-brand-ivory space-y-6 shadow-editorial-lg border border-brand-indigo">
             <h2 className="text-2xl sm:text-4xl font-extrabold">
               جاهز لتحويل فكرتك إلى مشروع رقمي ناجح؟
             </h2>
-            <p className="text-sm sm:text-base text-purple-200 max-w-2xl mx-auto leading-relaxed">
+            <p className="text-sm sm:text-base text-brand-mist max-w-2xl mx-auto leading-relaxed">
               تواصل مع فريقنا الهندسي اليوم، واحصل على تحليل فني واستشارة مجانية تحدد لك خارطة الطريق والتكلفة الدقيقة.
             </p>
             <div className="pt-2 flex flex-wrap items-center justify-center gap-4">

@@ -7,17 +7,20 @@ interface CategoryGridProps {
 
 export function CategoryGrid({ categories }: CategoryGridProps) {
   return (
-    <section id="categories" className="py-20 bg-slate-50 dark:bg-brand-dark-surface/50 border-y border-brand-border dark:border-brand-dark-border transition-colors">
+    <section
+      id="categories"
+      className="py-20 sm:py-24 bg-brand-ivory dark:bg-brand-dark-bg border-b border-brand-border dark:border-brand-dark-border transition-colors"
+    >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center max-w-2xl mx-auto mb-14">
-          <span className="text-xs font-bold text-brand-primary dark:text-brand-dark-primary tracking-wider uppercase bg-brand-subtle dark:bg-brand-dark-border px-3 py-1 rounded-full">
-            التصنيفات والخدمات
+        <div className="text-center max-w-2xl mx-auto mb-14 space-y-3">
+          <span className="font-latin text-[11px] font-bold tracking-[0.2em] uppercase text-brand-indigo dark:text-brand-gold block">
+            PROJECT CATEGORIES
           </span>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-brand-text dark:text-brand-dark-text mt-3">
-            إيه اللي حابب تنفذه؟
+          <h2 className="text-2xl sm:text-4xl font-bold text-brand-navy dark:text-brand-ivory">
+            ما الذي ترغب في بنائه اليوم؟
           </h2>
-          <p className="text-base text-brand-muted dark:text-brand-dark-muted mt-3 leading-relaxed">
-            تصفح النماذج والمشاريع المنفذة في مختلف المجالات، أو ابدأ فكرتك الجديدة على مقاسك.
+          <p className="text-sm sm:text-base text-brand-muted dark:text-brand-dark-muted leading-relaxed">
+            تصفح القطاعات والنماذج المنفذة عبر مختلف المجالات، أو اختر مسار التصميم المخصص بالكامل.
           </p>
         </div>
 

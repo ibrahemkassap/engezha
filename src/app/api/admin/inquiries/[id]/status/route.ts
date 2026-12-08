@@ -1,11 +1,15 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getAdminClient } from '@/lib/supabase/admin';
+import { requireAdminApi } from '@/lib/admin-auth';
 
 export async function PATCH(
   req: NextRequest,
   { params }: { params: { id: string } }
 ) {
   try {
+    const auth = await requireAdminApi();
+    if (!auth.authorized) return auth.response;
+
     const { status } = await req.json();
     const adminClient = getAdminClient();
 

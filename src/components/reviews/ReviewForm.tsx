@@ -1,9 +1,11 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
+import Link from 'next/link';
 import { StarRatingInput } from './StarRatingInput';
 import { reviewSchema } from '@/lib/validations/review';
-import { Send, CheckCircle2, AlertCircle } from 'lucide-react';
+import { useAuth } from '@/context/AuthContext';
+import { Send, CheckCircle2, AlertCircle, Lock } from 'lucide-react';
 import { Review } from '@/types';
 
 interface ReviewFormProps {
@@ -12,12 +14,19 @@ interface ReviewFormProps {
 }
 
 export function ReviewForm({ projectId, onReviewSubmitted }: ReviewFormProps) {
+  const { user, profile, isLoading } = useAuth();
   const [displayName, setDisplayName] = useState('');
   const [rating, setRating] = useState(5);
   const [comment, setComment] = useState('');
   const [loading, setLoading] = useState(false);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const [isSuccess, setIsSuccess] = useState(false);
+
+  useEffect(() => {
+    if (profile?.full_name && !displayName) {
+      setDisplayName(profile.full_name);
+    }
+  }, [profile, displayName]);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -49,7 +58,6 @@ export function ReviewForm({ projectId, onReviewSubmitted }: ReviewFormProps) {
       }
 
       setIsSuccess(true);
-      setDisplayName('');
       setComment('');
       setRating(5);
       if (onReviewSubmitted && data.review) {
@@ -63,9 +71,37 @@ export function ReviewForm({ projectId, onReviewSubmitted }: ReviewFormProps) {
     }
   };
 
+  if (!isLoading && !user) {
+    return (
+      <div className="bg-white dark:bg-brand-dark-surface rounded-2xl border border-brand-border dark:border-brand-dark-border p-6 shadow-editorial transition-colors">
+        <div className="flex items-start gap-3">
+          <div className="w-10 h-10 rounded-xl bg-brand-mist dark:bg-brand-dark-elevated text-brand-indigo dark:text-brand-gold flex items-center justify-center flex-shrink-0">
+            <Lock className="w-5 h-5" />
+          </div>
+          <div className="space-y-2">
+            <h3 className="text-base font-bold text-brand-navy dark:text-brand-ivory">
+              إضافة تقييم موثق
+            </h3>
+            <p className="text-xs text-brand-muted dark:text-brand-dark-muted leading-relaxed">
+              لضمان مصداقية التقييمات ومنع التعليقات الوهمية، يتطلب إرسال التقييم تسجيل الدخول بحسابك.
+            </p>
+            <div className="pt-1">
+              <Link
+                href="/auth"
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-brand-navy dark:bg-brand-gold text-brand-ivory dark:text-brand-navy text-xs font-bold hover:bg-brand-indigo transition-colors"
+              >
+                تسجيل الدخول أو إنشاء حساب
+              </Link>
+            </div>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
   return (
-    <div className="bg-white dark:bg-brand-dark-surface rounded-2xl border border-brand-border dark:border-brand-dark-border p-6 shadow-sm transition-colors">
-      <h3 className="text-lg font-bold text-brand-text dark:text-brand-dark-text mb-1">
+    <div className="bg-white dark:bg-brand-dark-surface rounded-2xl border border-brand-border dark:border-brand-dark-border p-6 shadow-editorial transition-colors">
+      <h3 className="text-lg font-bold text-brand-navy dark:text-brand-ivory mb-1">
         شاركنا رأيك في هذا العمل
       </h3>
       <p className="text-xs text-brand-muted dark:text-brand-dark-muted mb-5">
@@ -88,7 +124,7 @@ export function ReviewForm({ projectId, onReviewSubmitted }: ReviewFormProps) {
 
       <form onSubmit={handleSubmit} className="space-y-4">
         <div>
-          <label className="block text-xs font-semibold text-brand-text dark:text-brand-dark-text mb-2">
+          <label className="block text-xs font-semibold text-brand-navy dark:text-brand-ivory mb-2">
             تقييمك العام للمشروع
           </label>
           <StarRatingInput
@@ -99,7 +135,10 @@ export function ReviewForm({ projectId, onReviewSubmitted }: ReviewFormProps) {
         </div>
 
         <div>
-          <label htmlFor="displayName" className="block text-xs font-semibold text-brand-text dark:text-brand-dark-text mb-1.5">
+          <label
+            htmlFor="displayName"
+            className="block text-xs font-semibold text-brand-navy dark:text-brand-ivory mb-1.5"
+          >
             اسمك الكريم
           </label>
           <input
@@ -109,13 +148,16 @@ export function ReviewForm({ projectId, onReviewSubmitted }: ReviewFormProps) {
             onChange={(e) => setDisplayName(e.target.value)}
             disabled={loading}
             placeholder="مثال: أحمد عبد الله"
-            className="w-full px-3.5 py-2.5 rounded-xl border border-brand-border dark:border-brand-dark-border bg-brand-bg dark:bg-brand-dark-bg text-sm text-brand-text dark:text-brand-dark-text focus:outline-none focus:ring-2 focus:ring-brand-primary dark:focus:ring-brand-dark-primary placeholder:text-slate-400 dark:placeholder:text-brand-dark-muted/60"
+            className="input-field"
             required
           />
         </div>
 
         <div>
-          <label htmlFor="comment" className="block text-xs font-semibold text-brand-text dark:text-brand-dark-text mb-1.5">
+          <label
+            htmlFor="comment"
+            className="block text-xs font-semibold text-brand-navy dark:text-brand-ivory mb-1.5"
+          >
             تعليقك وملاحظاتك
           </label>
           <textarea
@@ -125,7 +167,7 @@ export function ReviewForm({ projectId, onReviewSubmitted }: ReviewFormProps) {
             onChange={(e) => setComment(e.target.value)}
             disabled={loading}
             placeholder="اكتب ما أعجبك في هذا النموذج أو أي اقتراح تراه مفيدًا..."
-            className="w-full px-3.5 py-2.5 rounded-xl border border-brand-border dark:border-brand-dark-border bg-brand-bg dark:bg-brand-dark-bg text-sm text-brand-text dark:text-brand-dark-text focus:outline-none focus:ring-2 focus:ring-brand-primary dark:focus:ring-brand-dark-primary placeholder:text-slate-400 dark:placeholder:text-brand-dark-muted/60"
+            className="input-field"
             required
           />
         </div>
@@ -133,7 +175,7 @@ export function ReviewForm({ projectId, onReviewSubmitted }: ReviewFormProps) {
         <button
           type="submit"
           disabled={loading}
-          className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl bg-brand-primary dark:bg-brand-dark-primary text-white text-sm font-bold hover:bg-brand-primaryHover dark:hover:bg-purple-600 disabled:opacity-50 transition-all shadow-sm"
+          className="btn-primary w-full sm:w-auto disabled:opacity-50"
         >
           {loading ? (
             <span>جاري الإرسال...</span>

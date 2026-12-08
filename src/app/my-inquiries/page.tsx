@@ -142,11 +142,11 @@ export default function MyInquiriesPage() {
                 return (
                   <div
                     key={inq.id}
-                    className="bg-white dark:bg-brand-dark-surface rounded-3xl border border-brand-border dark:border-brand-dark-border p-6 sm:p-7 shadow-xs hover:border-brand-primary/40 dark:hover:border-purple-500/40 transition-all space-y-5"
+                    className="bg-white dark:bg-brand-dark-surface rounded-3xl border border-brand-border dark:border-brand-dark-border p-6 sm:p-7 shadow-xs hover:border-brand-primary/40 dark:hover:border-brand-indigo/40 transition-all space-y-5"
                   >
                     <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-brand-border/60 dark:border-brand-dark-border/60 pb-4">
                       <div className="flex items-center gap-3">
-                        <span className="font-mono font-extrabold text-brand-primary dark:text-purple-300 text-base" dir="ltr">
+                        <span className="font-mono font-extrabold text-brand-primary dark:text-brand-gold text-base" dir="ltr">
                           {inq.id}
                         </span>
                         <InquiryStatusBadge status={inq.status} />
@@ -166,7 +166,7 @@ export default function MyInquiriesPage() {
                             key={st.step}
                             className={
                               stage >= st.step
-                                ? 'text-brand-primary dark:text-purple-300 font-extrabold'
+                                ? 'text-brand-primary dark:text-brand-gold font-extrabold'
                                 : 'text-slate-400'
                             }
                           >
@@ -180,7 +180,7 @@ export default function MyInquiriesPage() {
                             key={st.step}
                             className={`flex-1 h-full border-r border-white dark:border-slate-900 transition-all ${
                               stage >= st.step
-                                ? 'bg-gradient-to-r from-purple-600 to-brand-accent'
+                                ? 'bg-brand-indigo dark:bg-brand-gold'
                                 : 'bg-transparent'
                             }`}
                           />

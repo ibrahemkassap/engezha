@@ -4,19 +4,21 @@ import { MainFooter } from '@/components/layout/MainFooter';
 import { HeroSection } from '@/components/home/HeroSection';
 import { ThreeBusinessModelsSection } from '@/components/home/ThreeBusinessModelsSection';
 import { HomeServicesSection } from '@/components/home/HomeServicesSection';
+import { WhyEngezhaSection } from '@/components/home/WhyEngezhaSection';
 import { CategoryGrid } from '@/components/home/CategoryGrid';
 import { FeaturedProjects } from '@/components/home/FeaturedProjects';
 import { DevelopersMarketplaceBanner } from '@/components/home/DevelopersMarketplaceBanner';
 import { HowItWorksSection } from '@/components/home/HowItWorksSection';
+import { HomeInsightsSection } from '@/components/home/HomeInsightsSection';
 import { CustomProjectCta } from '@/components/home/CustomProjectCta';
 import { getCategories, getPublishedProjects } from '@/lib/data';
 
-export const revalidate = 60; // ISR cache revalidation
+export const revalidate = 60;
 
 export const metadata: Metadata = {
-  title: 'أنجزها (ENGEZHA) | منصة الإنتاج الرقمي وهندسة البرمجيات المتكاملة',
+  title: 'إنجزها | ENGEZHA — رؤيتك تبدأ بفكرة، وإنجزها تحوّلها إلى واقع',
   description:
-    'فكرتك تستحق أن تتحول إلى واقع رقمي. نصمم ونطور المواقع والمتاجر الإلكترونية وتطبيقات الموبايل والأنظمة السحابية لرواد الأعمال والشركات. كود نظيف وتجربة استثنائية.',
+    'شركة تقنية متخصصة في هندسة وتطوير المواقع، المتاجر الإلكترونية، تطبيقات الموبايل، البرمجيات المخصصة، وحلول الذكاء الاصطناعي. Your Vision. Our Technology.',
 };
 
 export default async function HomePage() {
@@ -30,8 +32,8 @@ export default async function HomePage() {
   const organizationSchema = {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    name: 'أنجزها | ENGEZHA',
-    alternateName: 'ENGEZHA Digital Production Platform',
+    name: 'إنجزها | ENGEZHA',
+    alternateName: 'ENGEZHA Technology',
     url: baseUrl,
     logo: `${baseUrl}/favicon.ico`,
     contactPoint: {
@@ -47,7 +49,7 @@ export default async function HomePage() {
   const webSiteSchema = {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
-    name: 'أنجزها | ENGEZHA',
+    name: 'إنجزها | ENGEZHA',
     url: baseUrl,
     potentialAction: {
       '@type': 'SearchAction',
@@ -71,11 +73,13 @@ export default async function HomePage() {
       <main className="flex-1 w-full max-w-full overflow-x-hidden">
         <HeroSection />
         <ThreeBusinessModelsSection />
-        <HomeServicesSection />
-        <CategoryGrid categories={categories} />
         <FeaturedProjects projects={projects} />
-        <DevelopersMarketplaceBanner />
+        <HomeServicesSection />
+        <WhyEngezhaSection />
+        <CategoryGrid categories={categories} />
         <HowItWorksSection />
+        <HomeInsightsSection />
+        <DevelopersMarketplaceBanner />
         <CustomProjectCta />
       </main>
       <MainFooter />

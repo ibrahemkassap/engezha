@@ -27,14 +27,14 @@ export default async function BlogIndexPage() {
         {/* Blog Hero */}
         <section className="relative py-14 sm:py-20 border-b border-brand-border/60 dark:border-brand-dark-border/60 overflow-hidden">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-5">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-subtle dark:bg-brand-dark-surface border border-brand-border dark:border-brand-dark-border text-xs font-bold text-brand-primary dark:text-purple-300">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-subtle dark:bg-brand-dark-surface border border-brand-border dark:border-brand-dark-border text-xs font-bold text-brand-primary dark:text-brand-gold">
               <BookOpen className="w-3.5 h-3.5" />
               <span>رؤى هندسية وتقنية لأصحاب الأعمال</span>
             </div>
 
-            <h1 className="text-3xl sm:text-5xl font-extrabold text-brand-text dark:text-brand-dark-text tracking-tight">
+            <h1 className="text-3xl sm:text-5xl font-bold text-brand-navy dark:text-brand-ivory tracking-tight">
               مركز المعرفة الرقمية <br />
-              <span className="text-transparent bg-clip-text bg-gradient-to-l from-purple-800 to-purple-950 dark:from-purple-300 dark:to-purple-500">
+              <span className="text-brand-indigo dark:text-brand-gold">
                 خبرات عملية لبناء وتوسيع مشاريعك
               </span>
             </h1>
@@ -52,7 +52,7 @@ export default async function BlogIndexPage() {
               {articles.map((article) => (
                 <article
                   key={article.id}
-                  className="bg-white dark:bg-brand-dark-surface rounded-3xl border border-brand-border dark:border-brand-dark-border overflow-hidden shadow-xs hover:shadow-xl hover:border-brand-primary/40 dark:hover:border-purple-500/40 transition-all flex flex-col justify-between group"
+                  className="bg-white dark:bg-brand-dark-surface rounded-3xl border border-brand-border dark:border-brand-dark-border overflow-hidden shadow-xs hover:shadow-xl hover:border-brand-primary/40 dark:hover:border-brand-indigo/40 transition-all flex flex-col justify-between group"
                 >
                   <div>
                     {/* Cover Image */}
@@ -63,7 +63,7 @@ export default async function BlogIndexPage() {
                         fill
                         className="object-cover group-hover:scale-105 transition-transform duration-500"
                       />
-                      <div className="absolute top-3 right-3 bg-purple-900/90 text-white text-[11px] font-bold px-2.5 py-1 rounded-lg backdrop-blur-xs">
+                      <div className="absolute top-3 right-3 bg-brand-navy/90 text-white text-[11px] font-bold px-2.5 py-1 rounded-lg backdrop-blur-xs">
                         {article.category}
                       </div>
                     </div>
@@ -79,7 +79,7 @@ export default async function BlogIndexPage() {
                         <span>{new Date(article.published_at).toLocaleDateString('ar-EG')}</span>
                       </div>
 
-                      <h2 className="text-lg font-extrabold text-brand-text dark:text-brand-dark-text group-hover:text-brand-primary dark:group-hover:text-purple-300 transition-colors leading-snug">
+                      <h2 className="text-lg font-extrabold text-brand-text dark:text-brand-dark-text group-hover:text-brand-primary dark:group-hover:text-brand-gold transition-colors leading-snug">
                         <Link href={`/blog/${article.slug}`}>
                           {article.title}
                         </Link>
@@ -119,7 +119,7 @@ export default async function BlogIndexPage() {
 
                     <Link
                       href={`/blog/${article.slug}`}
-                      className="inline-flex items-center gap-1 text-xs font-bold text-brand-primary dark:text-purple-300 group-hover:text-brand-accent transition-colors"
+                      className="inline-flex items-center gap-1 text-xs font-bold text-brand-primary dark:text-brand-gold group-hover:text-brand-accent transition-colors"
                     >
                       <span>قراءة المقال</span>
                       <ArrowLeft className="w-3.5 h-3.5 transition-transform group-hover:-translate-x-1" />

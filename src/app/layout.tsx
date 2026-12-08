@@ -1,60 +1,68 @@
 import type { Metadata, Viewport } from 'next';
-import { Cairo } from 'next/font/google';
+import { IBM_Plex_Sans_Arabic, Manrope } from 'next/font/google';
 import './globals.css';
 import { AuthProvider } from '@/context/AuthContext';
 import { ThemeProvider } from '@/components/theme/ThemeProvider';
 import { ProjectTransitionProvider } from '@/components/transitions/ProjectTransitionContext';
 
-const cairo = Cairo({
+const ibmPlexArabic = IBM_Plex_Sans_Arabic({
   subsets: ['arabic', 'latin'],
-  weight: ['400', '500', '600', '700', '800', '900'],
+  weight: ['400', '500', '600', '700'],
   variable: '--font-arabic',
+  display: 'swap',
+});
+
+const manrope = Manrope({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700', '800'],
+  variable: '--font-latin',
   display: 'swap',
 });
 
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
-  maximumScale: 1,
-  userScalable: false,
   viewportFit: 'cover',
 };
 
 export const metadata: Metadata = {
   metadataBase: new URL(
     process.env.NEXT_PUBLIC_APP_URL ||
-    (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : 'http://localhost:3000')
+      (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : 'https://engezha.vercel.app')
   ),
   title: {
-    default: 'انجزها | منصة تنفيذ المشاريع الرقمية والنماذج الاحترافية',
-    template: '%s | انجزها',
+    default: 'إنجزها | ENGEZHA — رؤيتك تبدأ بفكرة، وإنجزها تحوّلها إلى واقع',
+    template: '%s | إنجزها ENGEZHA',
   },
   description:
-    'فكرتك تستاهل تتنفذ باحتراف. اختار نموذج يلهمك من مواقع الشركات والمتاجر والتطبيقات، أو احكيلنا فكرتك ونبني لك تجربة رقمية مخصصة على مقاسك.',
+    'رؤيتك تبدأ بفكرة، وإنجزها تحوّلها إلى واقع. شركة تقنية متخصصة في هندسة وتطوير المواقع، المتاجر الإلكترونية، تطبيقات الموبايل، والحلول الرقمية القابلة للتوسع.',
   keywords: [
-    'انجزها',
+    'إنجزها',
+    'ENGEZHA',
     'تطوير مواقع',
     'تصميم متاجر إلكترونية',
     'تطبيقات الجوال',
     'برمجة أنظمة سحابية',
-    'نماذج ويب احترافية',
+    'حلول الذكاء الاصطناعي',
+    'هندسة برمجيات',
   ],
-  authors: [{ name: 'انجزها | ENGEZHA' }],
-  creator: 'انجزها',
+  authors: [{ name: 'إنجزها | ENGEZHA' }],
+  creator: 'ENGEZHA Technology',
   openGraph: {
     type: 'website',
     locale: 'ar_EG',
+    alternateLocale: ['en_US'],
     url: '/',
-    title: 'انجزها | فكرتك تستاهل تتنفذ باحتراف',
+    title: 'إنجزها | ENGEZHA — Your Vision. Our Technology.',
     description:
-      'اختار نموذج يلهمك، أو احكيلنا فكرتك ونبني لك تجربة رقمية على مقاسك.',
-    siteName: 'انجزها (ENGEZHA)',
+      'رؤيتك تبدأ بفكرة، وإنجزها تحوّلها إلى واقع. منتجات رقمية وهندسة برمجيات بمعايير عالمية.',
+    siteName: 'إنجزها | ENGEZHA',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'انجزها | فكرتك تستاهل تتنفذ باحتراف',
+    title: 'إنجزها | ENGEZHA — رؤيتك تبدأ بفكرة، وإنجزها تحوّلها إلى واقع',
     description:
-      'اختار نموذج يلهمك، أو احكيلنا فكرتك ونبني لك تجربة رقمية على مقاسك.',
+      'رؤيتك تبدأ بفكرة، وإنجزها تحوّلها إلى واقع. منتجات رقمية وهندسة برمجيات بمعايير عالمية.',
   },
   robots: {
     index: true,
@@ -68,13 +76,21 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="ar" dir="rtl" className={cairo.variable} suppressHydrationWarning>
-      <body className="min-h-screen w-full max-w-full overflow-x-hidden relative flex flex-col bg-brand-bg dark:bg-brand-dark-bg text-brand-text dark:text-brand-dark-text font-arabic antialiased selection:bg-brand-subtle selection:text-brand-primary dark:selection:bg-brand-dark-surface dark:selection:text-brand-dark-primary transition-colors duration-200">
-        <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange={false}>
+    <html
+      lang="ar"
+      dir="rtl"
+      className={`${ibmPlexArabic.variable} ${manrope.variable}`}
+      suppressHydrationWarning
+    >
+      <body className="min-h-screen w-full max-w-full overflow-x-hidden relative flex flex-col bg-brand-bg dark:bg-brand-dark-bg text-brand-text dark:text-brand-dark-text font-arabic antialiased selection:bg-brand-mist selection:text-brand-navy dark:selection:bg-brand-dark-elevated dark:selection:text-brand-gold transition-colors duration-200">
+        <ThemeProvider
+          attribute="class"
+          defaultTheme="light"
+          enableSystem
+          disableTransitionOnChange={false}
+        >
           <AuthProvider>
-            <ProjectTransitionProvider>
-              {children}
-            </ProjectTransitionProvider>
+            <ProjectTransitionProvider>{children}</ProjectTransitionProvider>
           </AuthProvider>
         </ThemeProvider>
       </body>

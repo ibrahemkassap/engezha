@@ -1,10 +1,12 @@
 import Link from 'next/link';
 import { getPublishedProjects } from '@/lib/data';
+import { requireAdminPage } from '@/lib/admin-auth';
 import { Layers, Plus, ExternalLink, Check } from 'lucide-react';
 
 export const dynamic = 'force-dynamic';
 
 export default async function AdminProjectsPage() {
+  await requireAdminPage();
   const projects = await getPublishedProjects();
 
   return (
@@ -23,13 +25,13 @@ export default async function AdminProjectsPage() {
           </p>
         </div>
 
-        <button
-          type="button"
-          className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-brand-primary text-white text-xs font-bold hover:bg-brand-primaryHover transition-all shadow-sm self-start sm:self-auto opacity-90 hover:opacity-100"
+        <Link
+          href="/sell-project"
+          className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-brand-primary text-white text-xs font-bold hover:bg-brand-primaryHover transition-all shadow-sm self-start sm:self-auto"
         >
           <Plus className="w-4 h-4" />
           <span>إضافة مشروع جديد</span>
-        </button>
+        </Link>
       </div>
 
       <div className="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-sm">

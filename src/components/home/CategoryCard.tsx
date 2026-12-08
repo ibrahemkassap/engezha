@@ -41,30 +41,30 @@ export function CategoryCard({ category }: CategoryCardProps) {
           : `/projects?category=${category.slug}`
       }
       className={cn(
-        'group relative p-6 rounded-2xl border transition-all duration-300 flex flex-col justify-between hover:shadow-lg',
+        'group relative p-6 rounded-2xl border transition-all duration-200 flex flex-col justify-between hover:shadow-editorial',
         isCustomMode
-          ? 'bg-gradient-to-br from-brand-deep to-slate-900 dark:from-brand-dark-surface dark:to-brand-dark-bg border-brand-primary/40 dark:border-brand-dark-border text-white'
-          : 'bg-white dark:bg-brand-dark-surface border-brand-border dark:border-brand-dark-border text-brand-text dark:text-brand-dark-text hover:border-brand-primary/40 dark:hover:border-brand-dark-primary/50'
+          ? 'bg-brand-navy border-brand-indigo text-brand-ivory'
+          : 'bg-white dark:bg-brand-dark-surface border-brand-border dark:border-brand-dark-border text-brand-navy dark:text-brand-ivory hover:border-brand-indigo dark:hover:border-brand-gold'
       )}
     >
       <div>
         <div
           className={cn(
-            'w-12 h-12 rounded-xl flex items-center justify-center mb-5 transition-transform group-hover:scale-110',
+            'w-11 h-11 rounded-xl flex items-center justify-center mb-5 transition-colors',
             isCustomMode
-              ? 'bg-brand-primary dark:bg-brand-dark-primary text-white shadow-md shadow-purple-900/30'
-              : 'bg-brand-subtle dark:bg-brand-dark-border text-brand-primary dark:text-brand-dark-primary'
+              ? 'bg-white/10 text-brand-gold'
+              : 'bg-brand-mist dark:bg-brand-dark-elevated text-brand-indigo dark:text-brand-gold group-hover:bg-brand-navy group-hover:text-brand-gold'
           )}
         >
-          <IconComponent className="w-6 h-6" />
+          <IconComponent className="w-5 h-5" />
         </div>
 
         <h3
           className={cn(
-            'text-lg font-bold mb-2 transition-colors',
+            'text-base sm:text-lg font-bold mb-2 transition-colors',
             isCustomMode
-              ? 'text-white'
-              : 'text-brand-text dark:text-brand-dark-text group-hover:text-brand-primary dark:group-hover:text-brand-dark-primary'
+              ? 'text-brand-ivory'
+              : 'text-brand-navy dark:text-brand-ivory group-hover:text-brand-indigo dark:group-hover:text-brand-gold'
           )}
         >
           {category.name}
@@ -72,28 +72,26 @@ export function CategoryCard({ category }: CategoryCardProps) {
 
         <p
           className={cn(
-            'text-sm leading-relaxed',
-            isCustomMode ? 'text-slate-300 dark:text-brand-dark-muted' : 'text-brand-muted dark:text-brand-dark-muted'
+            'text-xs sm:text-sm leading-relaxed',
+            isCustomMode
+              ? 'text-brand-mist/80'
+              : 'text-brand-muted dark:text-brand-dark-muted'
           )}
         >
           {category.description}
         </p>
       </div>
 
-      <div className="mt-6 pt-4 border-t border-brand-border/40 dark:border-brand-dark-border flex items-center gap-1.5 text-xs font-bold">
-        <span
-          className={cn(
-            isCustomMode ? 'text-brand-accent dark:text-brand-dark-action' : 'text-brand-primary dark:text-brand-dark-primary'
-          )}
-        >
-          {isCustomMode ? 'ابدأ فكرتك من الصفر' : 'استعراض النماذج'}
-        </span>
-        <ArrowLeft
-          className={cn(
-            'w-3.5 h-3.5 transition-transform group-hover:-translate-x-1',
-            isCustomMode ? 'text-brand-accent dark:text-brand-dark-action' : 'text-brand-primary dark:text-brand-dark-primary'
-          )}
-        />
+      <div
+        className={cn(
+          'mt-6 pt-4 border-t flex items-center justify-between text-xs font-bold',
+          isCustomMode
+            ? 'border-white/10 text-brand-gold'
+            : 'border-brand-border/70 dark:border-brand-dark-border text-brand-indigo dark:text-brand-gold'
+        )}
+      >
+        <span>{isCustomMode ? 'ابدأ فكرتك المخصصة' : 'استعراض النماذج'}</span>
+        <ArrowLeft className="w-3.5 h-3.5 transition-transform group-hover:-translate-x-1" />
       </div>
     </Link>
   );

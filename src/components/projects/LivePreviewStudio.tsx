@@ -146,7 +146,7 @@ export function LivePreviewStudio({ project }: LivePreviewStudioProps) {
           <button
             type="button"
             onClick={handleOrderLaunch}
-            className="flex items-center gap-2 px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-xl bg-brand-action hover:bg-brand-actionHover text-white text-xs sm:text-sm font-extrabold shadow-lg shadow-orange-900/30 active:scale-95 transition-all"
+            className="flex items-center gap-2 px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-xl bg-brand-gold hover:bg-brand-accentHover text-brand-navy text-xs sm:text-sm font-bold shadow-sm active:scale-95 transition-all"
             title="اطلب موقعاً مماثلاً لهويتك"
           >
             <Rocket className="w-4 h-4" />

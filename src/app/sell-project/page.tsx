@@ -44,31 +44,31 @@ export default function SellProjectPage() {
           </nav>
 
           {/* Hero Section */}
-          <div className="relative rounded-3xl overflow-hidden bg-gradient-to-br from-[#120D26] via-[#1A1338] to-[#0D0A1C] text-white p-6 sm:p-12 md:p-16 border border-purple-900/40 shadow-2xl">
+          <div className="relative rounded-3xl overflow-hidden bg-gradient-to-br from-[#120D26] via-[#1A1338] to-[#0D0A1C] text-white p-6 sm:p-12 md:p-16 border border-brand-indigo/40 shadow-2xl">
             {/* Ambient background decorative orbs */}
-            <div className="absolute top-0 right-0 w-80 h-80 bg-purple-600/20 rounded-full blur-3xl pointer-events-none" />
-            <div className="absolute bottom-0 left-0 w-80 h-80 bg-orange-500/15 rounded-full blur-3xl pointer-events-none" />
+            <div className="absolute top-0 right-0 w-80 h-80 bg-brand-indigo/20 rounded-full blur-3xl pointer-events-none" />
+            <div className="absolute bottom-0 left-0 w-80 h-80 bg-brand-gold/15 rounded-full blur-3xl pointer-events-none" />
 
             <div className="relative z-10 max-w-4xl space-y-6">
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-purple-500/20 border border-purple-400/30 text-xs font-bold text-purple-300">
-                <Code2 className="w-4 h-4 text-orange-400" />
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-indigo/20 border border-brand-gold/30 text-xs font-bold text-brand-gold">
+                <Code2 className="w-4 h-4 text-brand-gold" />
                 <span>برنامج شراكة مطوري أنجزها (ENGEZHA Developer Network)</span>
               </div>
 
               <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-[1.25] tracking-tight">
                 أكوادك على الهارد متسيبهاش تركن.. <br />
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 via-amber-300 to-purple-300">
+                <span className="text-brand-gold">
                   حوّل مشاريعك الجاهزة لأرباح مستمرة!
                 </span>
               </h1>
 
-              <p className="text-sm sm:text-lg text-purple-200/90 leading-relaxed max-w-3xl">
+              <p className="text-sm sm:text-lg text-brand-mist/90 leading-relaxed max-w-3xl">
                 في مبرمجين كتير بنوا مواقع، تطبيقات، ومتاجر فائقة الجودة، لكن واجهوا صعوبة في الوصول لعملاء يشتروها أو تسويقها بمبالغ مجزية.
                 هنا دور <strong className="text-white font-extrabold">منصة أنجزها</strong>: بنجهز مشروعك في استوديو العرض التفاعلي الحي، نسوقه لشبكة عملائنا من أصحاب الشركات ورواد الأعمال، ونسلمك أرباحك عند كل بيع أو ترخيص.
               </p>
 
               {/* Trust Badges */}
-              <div className="pt-2 flex flex-wrap items-center gap-4 text-xs font-semibold text-purple-200/80">
+              <div className="pt-2 flex flex-wrap items-center gap-4 text-xs font-semibold text-brand-mist/80">
                 <div className="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/5 border border-white/10">
                   <ShieldCheck className="w-4 h-4 text-emerald-400" />
                   <span>عقود وساطة وحفظ ملكية فكرية NDA</span>
@@ -80,7 +80,7 @@ export default function SellProjectPage() {
                 </div>
 
                 <div className="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/5 border border-white/10">
-                  <Coins className="w-4 h-4 text-orange-400" />
+                  <Coins className="w-4 h-4 text-brand-gold" />
                   <span>خيارات: بيع حصري كامل أو تراخيص متكررة</span>
                 </div>
               </div>
@@ -104,7 +104,7 @@ export default function SellProjectPage() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {/* Card 1 */}
               <div className="bg-white dark:bg-brand-dark-surface rounded-3xl border border-brand-border dark:border-brand-dark-border p-6 sm:p-8 space-y-4 shadow-sm hover:border-brand-primary/60 transition-all">
-                <div className="w-12 h-12 rounded-2xl bg-purple-100 dark:bg-purple-950/60 text-brand-primary dark:text-brand-dark-primary flex items-center justify-center shadow-xs">
+                <div className="w-12 h-12 rounded-2xl bg-brand-mist dark:bg-brand-dark-elevated text-brand-primary dark:text-brand-dark-primary flex items-center justify-center shadow-xs">
                   <MonitorPlay className="w-6 h-6" />
                 </div>
                 <h3 className="text-base sm:text-lg font-bold text-brand-text dark:text-brand-dark-text">
@@ -117,7 +117,7 @@ export default function SellProjectPage() {
 
               {/* Card 2 */}
               <div className="bg-white dark:bg-brand-dark-surface rounded-3xl border border-brand-border dark:border-brand-dark-border p-6 sm:p-8 space-y-4 shadow-sm hover:border-brand-primary/60 transition-all">
-                <div className="w-12 h-12 rounded-2xl bg-orange-100 dark:bg-orange-950/60 text-brand-action flex items-center justify-center shadow-xs">
+                <div className="w-12 h-12 rounded-2xl bg-brand-gold/15 text-brand-gold flex items-center justify-center shadow-xs">
                   <Briefcase className="w-6 h-6" />
                 </div>
                 <h3 className="text-base sm:text-lg font-bold text-brand-text dark:text-brand-dark-text">
@@ -268,15 +268,15 @@ export default function SellProjectPage() {
           </div>
 
           {/* Quick Support Banner */}
-          <div className="p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-purple-900 to-indigo-950 text-white flex flex-col sm:flex-row items-center justify-between gap-6 shadow-xl">
+          <div className="p-6 sm:p-8 rounded-3xl bg-brand-navy text-brand-ivory flex flex-col sm:flex-row items-center justify-between gap-6 shadow-editorial-lg border border-brand-indigo">
             <div className="space-y-1 text-center sm:text-right">
-              <span className="text-xs font-bold text-orange-400 uppercase tracking-wider block">
+              <span className="text-xs font-bold text-brand-gold uppercase tracking-wider block">
                 تواصل مباشر وسريع
               </span>
               <h3 className="text-lg sm:text-xl font-extrabold text-white">
                 عندك استفسار قبل ما تبعت تفاصيل مشروعك؟
               </h3>
-              <p className="text-xs text-purple-200/80">
+              <p className="text-xs text-brand-mist/80">
                 فريق التطوير والشراكات في أنجزها متاح للرد على أي استفسار فني أو مالي على الواتساب.
               </p>
             </div>

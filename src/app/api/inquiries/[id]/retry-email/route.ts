@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getAdminClient } from '@/lib/supabase/admin';
 import { sendInquiryNotificationEmail } from '@/lib/email/mailer';
+import { requireAdminApi } from '@/lib/admin-auth';
 import { ProjectInquiry } from '@/types';
 
 export async function POST(
@@ -8,6 +9,9 @@ export async function POST(
   { params }: { params: { id: string } }
 ) {
   try {
+    const auth = await requireAdminApi();
+    if (!auth.authorized) return auth.response;
+
     const inquiryId = params.id;
     const adminClient = getAdminClient();
 

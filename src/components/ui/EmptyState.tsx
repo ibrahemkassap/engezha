@@ -32,7 +32,7 @@ export function EmptyState({
       {actionText && actionHref && (
         <Link
           href={actionHref}
-          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-brand-primary dark:bg-brand-dark-primary text-white text-xs font-bold hover:bg-brand-primaryHover dark:hover:bg-purple-600 transition-all shadow-xs"
+          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-brand-primary dark:bg-brand-dark-primary text-white text-xs font-bold hover:bg-brand-primaryHover dark:hover:bg-brand-indigo transition-all shadow-xs"
         >
           {actionText}
         </Link>
@@ -42,7 +42,7 @@ export function EmptyState({
         <button
           type="button"
           onClick={onActionClick}
-          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-brand-primary dark:bg-brand-dark-primary text-white text-xs font-bold hover:bg-brand-primaryHover dark:hover:bg-purple-600 transition-all shadow-xs"
+          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-brand-primary dark:bg-brand-dark-primary text-white text-xs font-bold hover:bg-brand-primaryHover dark:hover:bg-brand-indigo transition-all shadow-xs"
         >
           {actionText}
         </button>

@@ -1,10 +1,12 @@
 import { getAllInquiries } from '@/lib/admin-data';
+import { requireAdminPage } from '@/lib/admin-auth';
 import { InquiriesTableClient } from '@/components/admin/InquiriesTableClient';
 import { Inbox } from 'lucide-react';
 
 export const dynamic = 'force-dynamic';
 
 export default async function AdminInquiriesPage() {
+  await requireAdminPage();
   const inquiries = await getAllInquiries();
 
   return (

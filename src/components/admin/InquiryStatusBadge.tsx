@@ -19,7 +19,7 @@ const STATUS_CONFIG: Record<
   },
   in_progress: {
     label: 'قيد التنفيذ',
-    className: 'bg-purple-50 dark:bg-purple-950/50 text-purple-700 dark:text-purple-300 border-purple-200 dark:border-purple-800',
+    className: 'bg-brand-mist/70 dark:bg-brand-navy/50 text-brand-indigo dark:text-brand-gold border-brand-border dark:border-brand-indigo',
   },
   completed: {
     label: 'مكتمل',

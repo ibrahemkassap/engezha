@@ -34,7 +34,7 @@ export default async function StartProjectPage({
       <MainHeader />
       <main className="flex-1 py-12 bg-brand-bg dark:bg-brand-dark-bg transition-colors duration-200 relative overflow-hidden">
         {/* Ambient Top Glow for Studio Arrival */}
-        <div className="absolute top-0 right-1/2 translate-x-1/2 w-[700px] h-[350px] bg-gradient-to-b from-purple-500/20 via-orange-500/10 to-transparent blur-3xl -z-10 pointer-events-none" />
+        <div className="absolute top-0 right-1/2 translate-x-1/2 w-[700px] h-[350px] bg-gradient-to-b from-brand-mist/60 dark:from-brand-indigo/15 to-transparent blur-3xl -z-10 pointer-events-none" />
 
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8 animate-in fade-in zoom-in-[0.98] duration-500">
           {/* Header */}
