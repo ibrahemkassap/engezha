@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 110" width="460" height="110" fill="none">
+  <defs>
+    <linearGradient id="hexMainGrad" x1="15" y1="10" x2="95" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9333EA" />
+      <stop offset="50%" stop-color="#6D28D9" />
+      <stop offset="100%" stop-color="#3B0764" />
+    </linearGradient>
+    <linearGradient id="ribbonGrad" x1="20" y1="20" x2="90" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F3E8FF" />
+      <stop offset="50%" stop-color="#C084FC" />
+      <stop offset="100%" stop-color="#7E22CE" />
+    </linearGradient>
+    <filter id="altShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#581C87" flood-opacity="0.25" />
+    </filter>
+  </defs>
+  <g filter="url(#altShadow)" transform="translate(14, 11)">
+    <path d="M44 4L78.6 24V64L44 84L9.4 64V24L44 4Z" fill="url(#hexMainGrad)" />
+    <path d="M44 6.5L76.4 25.2V62.8L44 81.5L11.6 62.8V25.2L44 6.5Z" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1.2" />
+    <path d="M26 27H62L55 35H35V41H52L46 48H35V54H54L64 42L69 47L56 62H26V27Z" fill="#FFFFFF" />
+    <path d="M54 54L64 42L69 47L56 62H50L54 54Z" fill="url(#ribbonGrad)" />
+    <polygon points="62,25 67,28 62,31 57,28" fill="#E9D5FF" />
+  </g>
+  <g transform="translate(114, 0)">
+    <text x="0" y="53" font-family="'Plus Jakarta Sans', 'Montserrat', 'Segoe UI', sans-serif" font-weight="900" font-size="35" letter-spacing="2.5" fill="#FFFFFF">
+      ENGEZ<tspan fill="#7C3AED">HA</tspan>
+    </text>
+    <path d="M2 64H28L24 68H2V64Z" fill="#7C3AED" />
+    <path d="M32 64H42L38 68H28L32 64Z" fill="#C084FC" />
+    <text x="50" y="69.5" font-family="'Cairo', 'Segoe UI', Tahoma, sans-serif" font-weight="700" font-size="13.5" letter-spacing="0.5" fill="#CBD5E1">
+      أنجزها • SOFTWARE &amp; SYSTEMS
+    </text>
+  </g>
+</svg>

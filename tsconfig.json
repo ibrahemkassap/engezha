@@ -22,5 +22,8 @@
     }
   },
   "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
-  "exclude": ["node_modules"]
+  // v16: the standalone admin app lives in admin/ with its own
+  // tsconfig — the root type-check must not cover it (its @/* paths
+  // resolve against admin/src, not ./src).
+  "exclude": ["node_modules", "admin"]
 }

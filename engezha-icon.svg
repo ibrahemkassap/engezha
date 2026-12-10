@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" fill="none">
+  <defs>
+    <linearGradient id="hexIconGrad" x1="15" y1="10" x2="85" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9333EA" />
+      <stop offset="50%" stop-color="#6D28D9" />
+      <stop offset="100%" stop-color="#3B0764" />
+    </linearGradient>
+    <linearGradient id="ribbonIconGrad" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F3E8FF" />
+      <stop offset="100%" stop-color="#C084FC" />
+    </linearGradient>
+  </defs>
+  <g transform="translate(2, 2)">
+    <path d="M48 4L86 26V70L48 92L10 70V26L48 4Z" fill="url(#hexIconGrad)" />
+    <path d="M48 6.8L83.5 27.3V68.7L48 89.2L12.5 68.7V27.3L48 6.8Z" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.3" />
+    <path d="M28 29H68L60 38H38V44.5H57L50.5 52H38V59H59L70 46L75.5 51.5L61 68H28V29Z" fill="#FFFFFF" />
+    <path d="M59 59L70 46L75.5 51.5L61 68H54.5L59 59Z" fill="url(#ribbonIconGrad)" />
+    <polygon points="68,27 73.5,30.5 68,34 62.5,30.5" fill="#E9D5FF" />
+  </g>
+</svg>
